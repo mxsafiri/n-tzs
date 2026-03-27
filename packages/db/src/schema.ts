@@ -54,7 +54,7 @@ export const approvalType = pgEnum('approval_type', ['bank', 'platform'])
 
 export const approvalDecision = pgEnum('approval_decision', ['approved', 'rejected'])
 
-export const pspProvider = pgEnum('psp_provider', ['bank_transfer', 'zenopay'])
+export const pspProvider = pgEnum('psp_provider', ['bank_transfer', 'zenopay', 'selcom'])
 
 export const banks = pgTable(
   'banks',
